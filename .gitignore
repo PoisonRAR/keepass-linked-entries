@@ -1,0 +1,10 @@
+out/
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.plgx
+*.kdbx
+*.zip
+*.log
